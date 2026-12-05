@@ -1,9 +1,13 @@
-#include "../include/lob/types.hpp"
+#include "lob/order_book.hpp"
 
-#include <stdio.h>
-using namespace std;
+#include <stdexcept>
 
-class OrderBook {
+namespace lob {
 
-  void add_limit_order(OrderId id, Side side, Price price, Qty qty) {}
-};
+OrderBook::OrderBook(std::size_t initial_capacity) {
+  if (initial_capacity == 0) {
+    throw std::invalid_argument("initial_capacity must be greater than 0");
+  }
+}
+
+} // namespace lob

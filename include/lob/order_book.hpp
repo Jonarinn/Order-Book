@@ -1,16 +1,10 @@
 #pragma once
 
+#include "order.hpp"
 #include "types.hpp"
 #include <cstddef>
 
 namespace lob {
-
-struct Order {
-  OrderId id;
-  Price price;
-  Qty quantity;
-  Side side;
-};
 
 class OrderBook {
 public:
